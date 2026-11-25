@@ -158,6 +158,9 @@ target/
 # Jupyter Notebook
 .ipynb_checkpoints
 
+# Local fine-tuned models and evaluation outputs
+artifacts/
+
 # IPython
 profile_default/
 ipython_config.py
