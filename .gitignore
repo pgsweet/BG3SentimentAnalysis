@@ -158,8 +158,11 @@ target/
 # Jupyter Notebook
 .ipynb_checkpoints
 
-# Local fine-tuned models and evaluation outputs
-artifacts/
+# Keep saved results and run settings; exclude model weights
+artifacts/**/*.safetensors
+artifacts/**/*.bin
+artifacts/**/*.pt
+artifacts/**/*.pth
 
 # IPython
 profile_default/
